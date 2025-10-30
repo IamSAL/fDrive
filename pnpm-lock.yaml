@@ -4,10 +4,20 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  fdrive: link:../../Library/pnpm/global/5/node_modules/fdrive
+  fdrie: link:../../Library/pnpm/global/5/node_modules/fdrie
+
 importers:
 
   .:
     dependencies:
+      fdrie:
+        specifier: link:../../Library/pnpm/global/5/node_modules/fdrie
+        version: link:../../Library/pnpm/global/5/node_modules/fdrie
+      fdrive:
+        specifier: link:../../Library/pnpm/global/5/node_modules/fdrive
+        version: link:../../Library/pnpm/global/5/node_modules/fdrive
       gluegun:
         specifier: latest
         version: 5.2.0
@@ -2119,6 +2129,7 @@ packages:
   rclone.js@0.6.6:
     resolution: {integrity: sha512-Dxh34cab/fNjFq5SSm0fYLNkGzG2cQSBy782UW9WwxJCEiVO4cGXkvaXcNlgv817dK8K8PuQ+NHUqSAMMhWujQ==}
     engines: {node: '>=12'}
+    cpu: [arm, arm64, mips, mipsel, x32, x64]
     os: [darwin, freebsd, linux, openbsd, sunos, win32]
     hasBin: true
 

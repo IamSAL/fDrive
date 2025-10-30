@@ -1,0 +1,3 @@
+overrides:
+  fdrie: link:../../Library/pnpm/global/5/node_modules/fdrie
+  fdrive: link:../../Library/pnpm/global/5/node_modules/fdrive
